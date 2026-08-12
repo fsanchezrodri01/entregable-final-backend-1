@@ -1,0 +1,11 @@
+<h1>{{product.title}}</h1>
+
+<div class="card">
+  <p><strong>Descripción:</strong> {{product.description}}</p>
+  <p><strong>Categoría:</strong> {{product.category}}</p>
+  <p><strong>Precio:</strong> ${{product.price}}</p>
+  <p><strong>Stock:</strong> {{product.stock}}</p>
+  <p><strong>Código:</strong> {{product.code}}</p>
+  <a class="btn" href="/products">Volver</a>
+  <a class="btn" href="/api/carts/64f1d7088d3d7fe1f7b2e2a1/products/{{product._id}}" target="_blank">Agregar al carrito</a>
+</div>
